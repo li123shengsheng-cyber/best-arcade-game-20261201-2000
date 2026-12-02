@@ -1,0 +1,18 @@
+[
+  {
+    "name": "1-title.jpg",
+    "query": "?shot=title&seed=1"
+  },
+  {
+    "name": "2-gameplay.jpg",
+    "query": "?shot=play&seed=1"
+  },
+  {
+    "name": "3-action.jpg",
+    "query": "?shot=action&seed=1"
+  },
+  {
+    "name": "4-gameover.jpg",
+    "query": "?shot=over&seed=1"
+  }
+]
